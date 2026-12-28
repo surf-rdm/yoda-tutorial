@@ -174,8 +174,8 @@ the search box
 
 ::: solution
 Voilà! You should now have at least one result. However, how do you know
-what is the good one? You will have to bring it to your working area in
-order to inspect it.
+what is the good one? Just try to find a picture in the dataset, and look at the 
+preview in the Yoda portal.
 :::
 ::::::
 

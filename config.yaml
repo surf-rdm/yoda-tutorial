@@ -64,7 +64,7 @@ contact: 'eduard.klapwijk@surf.nl'
 # - another-learner.md
 
 # Order of episodes in your lesson
-episodes:
+episodes: 
 - introduction.Rmd
 - connecting.Rmd
 - finding-reusing.Rmd
@@ -72,15 +72,16 @@ episodes:
 - supervised-rdm.Rmd
 - archiving-publishing.Rmd
 - epilogue.Rmd
+- administrators.Rmd
 
 # Information for Learners
-learners:
+learners: 
 
 # Information for Instructors
-instructors:
+instructors: 
 
 # Learner Profiles
-profiles:
+profiles: 
 
 # Customisation ---------------------------------------------
 #
