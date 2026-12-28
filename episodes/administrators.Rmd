@@ -131,6 +131,14 @@ To create a data manager group:
 
 ## How to empty and restore files from the trash
 
+Yoda runs on top of [iRODS](https://irods.org/){target="_blank"} software, and
+for some administrative tasks you need to work directly in the iRODS layer. 
+More information can be found on 
+[this page about connecting to Yoda via iCommands](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/19824798/Data+handling+in+Yoda+iRODS+using+iCommands){target="_blank"} and in the 
+[iRODS documentation](https://docs.irods.org/){target="_blank"}.
+Emptying and restoring files from the trash is an example of an administrative
+task that takes place via iCommands.
+
 #### Cleaning the trash
 
 As an administrator with sufficient rights, you can use iRODS'
